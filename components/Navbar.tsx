@@ -60,7 +60,9 @@ function Navbar() {
         >
           <li className="order-2 pb-5 md:pb-0">
             <a
-              href="https://www.linkedin.com/in/muhammad-ikhsan-kurniawan-0b763028a/"
+              href="https://www.linkedin.com/in/mikhsank/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="font-semibold text-base"
             >
               <Button

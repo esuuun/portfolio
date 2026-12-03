@@ -3,25 +3,20 @@ import React from "react";
 import {
   Card,
   CardContent,
-  CardDescription,
   CardFooter,
   CardHeader,
-  CardTitle,
 } from "./ui/card";
-import { Avatar, AvatarFallback, AvatarImage } from "./ui/avatar";
+import { Avatar, AvatarImage } from "./ui/avatar";
 import { Button } from "./ui/button";
-import { Github, Instagram, Linkedin, Twitter } from "lucide-react";
+import { Github, Instagram, Linkedin } from "lucide-react";
 
 import { Stars } from "@react-three/drei";
 import { Canvas } from "@react-three/fiber";
 import { Meteors } from "./ui/meteors";
-import { useScroll, useTransform, motion } from "framer-motion";
+import { motion } from "framer-motion";
 import { HeroHighlight, Highlight } from "./ui/hero-highlight";
 
 function HeroSection() {
-  const { scrollYProgress } = useScroll({ offset: ["start end", "end start"] });
-  const y = useTransform(scrollYProgress, [0, 1], [0, 200]);
-
   const upAnimation = (delay = 0) => ({
     initial: { opacity: 0, y: 30 },
     animate: {
@@ -49,14 +44,13 @@ function HeroSection() {
             duration: 0.5,
             ease: [0.4, 0.0, 0.2, 1],
           }}
-          className="text-2xl px-4 md:text-4xl lg:text-5xl font-bold text-neutral-700 dark:text-white max-w-4xl leading-relaxed lg:leading-snug text-center mx-auto "
+          className="text-2xl px-4 md:text-4xl lg:text-5xl font-bold text-neutral-700 dark:text-white max-w-4xl leading-relaxed lg:leading-snug text-center mx-auto"
         >
-          {/* With insomnia, nothing&apos;s real. Everything is far away. Everything
-          is a{" "} */}
-          Hi There! Welcome to My Portfolio – Showcasing My{" "}
+          Hi, I&apos;m Ikhsan &mdash; Building{" "}
           <Highlight className="text-black dark:text-white">
-            Work and Passion!
-          </Highlight>
+            Systems, Data &amp; AI
+          </Highlight>{" "}
+          that hold up in production.
         </motion.h1>
       </HeroHighlight>
 
@@ -70,44 +64,56 @@ function HeroSection() {
               variants={upAnimation(0)}
               initial="initial"
               whileInView="animate"
-              viewport={{ amount: 0.5 }}
-              className="flex justify-between flex-wrap"
+              viewport={{ once: true, amount: 0.5 }}
+              className="flex justify-between gap-4 flex-wrap"
             >
               <div className="flex gap-3">
                 <Avatar className="h-16 w-16">
                   <AvatarImage
-                    src="avatar\avatar-blink.png"
+                    src="/avatar/avatar-blink.png"
                     className="-translate-y-2"
                   />
                 </Avatar>
                 <div className="flex flex-col">
-                  <span className="font-bold">Hey i'm Ikhsan.</span>
+                  <span className="font-bold">Muhammad Ikhsan Kurniawan</span>
                   <span className="text-foreground/50">
-                    Computer Engineering student at University of Indonesia
+                    Computer Engineering student at Universitas Indonesia
                   </span>
                 </div>
               </div>
-              <div className="flex gap-3 ">
-                <a href="https://github.com/esuuun">
+              <div className="flex gap-3">
+                <a
+                  href="https://github.com/esuuun"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <Button
                     variant="outline"
                     size="icon"
-                    className="transition ease-in-out duration-700  hover:bg-transparent hover:ring-4 ring-muted "
+                    className="transition ease-in-out duration-700 hover:bg-transparent hover:ring-4 ring-muted"
                   >
                     <Github className="h-4 w-4" />
                   </Button>
                 </a>
-                <a href="https://www.linkedin.com/in/muhammad-ikhsan-kurniawan-0b763028a/">
+                <a
+                  href="https://www.linkedin.com/in/mikhsank/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <Button
                     variant="outline"
                     size="icon"
-                    className="transition ease-in-out duration-700  hover:bg-transparent hover:ring-4 ring-muted "
+                    className="transition ease-in-out duration-700 hover:bg-transparent hover:ring-4 ring-muted"
                   >
                     <Linkedin className="h-4 w-4" />
                   </Button>
                 </a>
 
-                <a href="https://www.instagram.com/ikhsankwn/">
+                <a
+                  href="https://www.instagram.com/ikhsankwn/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <Button
                     variant="outline"
                     size="icon"
@@ -116,7 +122,11 @@ function HeroSection() {
                     <Instagram className="h-4 w-4" />
                   </Button>
                 </a>
-                <a href="https://www.linkedin.com/in/muhammad-ikhsan-kurniawan-0b763028a/">
+                <a
+                  href="https://www.linkedin.com/in/mikhsank/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <Button
                     variant="outline"
                     className="font-semibold text-base transition ease-in-out duration-700 hover:bg-transparent hover:ring-4 ring-muted"
@@ -132,14 +142,14 @@ function HeroSection() {
               variants={upAnimation(0.2)}
               initial="initial"
               whileInView="animate"
-              viewport={{ amount: 0 }}
-              className="text-4xl font-semibold"
+              viewport={{ once: true, amount: 0 }}
+              className="text-3xl md:text-4xl font-semibold"
             >
-              Passionate about crafting{" "}
+              From containerized{" "}
               <span className="italic font-serif font-normal">
-                exceptional{" "}
+                infrastructure
               </span>{" "}
-              digital experiences.
+              to financial ML &amp; full-stack apps.
             </motion.p>
           </CardContent>
           <CardFooter>
@@ -147,20 +157,20 @@ function HeroSection() {
               variants={upAnimation(0.3)}
               initial="initial"
               whileInView="animate"
-              viewport={{ amount: 1 }}
-              className="text-xl font-medium text-foreground/60"
+              viewport={{ once: true, amount: 0.5 }}
+              className="text-lg md:text-xl font-medium text-foreground/60"
             >
-              Hey!, I’m Ikhsan! Welcome to my world. I specialize in designing
-              and developing beautiful, user-friendly websites and digital
-              experiences. With a focus on clean design and seamless
-              functionality, I aim to create solutions that leave a lasting
-              impression.
+              Currently interning in AML MIS &amp; Reporting at Superbank, with
+              previous engineering and research stints at Nanovest, NTUST
+              Taiwan, and Pertamina. I work mostly with Python, SQL, Linux,
+              Docker, and TypeScript&mdash;turning messy operational or data
+              problems into reliable software.
             </motion.p>
           </CardFooter>
         </Card>
 
         {/* img */}
-        <Card className="relative bg-gradient-to-br from-muted to-card w-screen lg:max-w-sm rounded-3xl overflow-hidden">
+        <Card className="relative bg-gradient-to-br from-muted to-card w-screen lg:max-w-sm rounded-3xl overflow-hidden min-h-[380px]">
           <div className="absolute inset-0 z-0">
             <Canvas>
               <Stars
@@ -180,9 +190,9 @@ function HeroSection() {
               variants={upAnimation(0.5)}
               initial="initial"
               whileInView="animate"
-              viewport={{ amount: 0.5 }}
-              src="avatar/avatar-hi.png"
-              alt=""
+              viewport={{ once: true, amount: 0.5 }}
+              src="/avatar/avatar-hi.png"
+              alt="Ikhsan avatar"
               className="h-80 object-cover"
             />
             <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-card via-card/70 to-transparent z-20" />

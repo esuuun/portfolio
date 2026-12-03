@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#38bdf8" stroke-width="1">
+    <path d="M0 100 H800 M0 200 H800 M0 300 H800 M0 400 H800 M0 500 H800"/>
+    <path d="M100 0 V600 M200 0 V600 M300 0 V600 M400 0 V600 M500 0 V600 M600 0 V600 M700 0 V600"/>
+  </g>
+  <rect x="60" y="60" width="680" height="480" rx="24" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <text x="100" y="125" fill="#38bdf8" font-family="Arial, sans-serif" font-size="16" font-weight="bold" letter-spacing="2">UNDERGRADUATE THESIS • 2026</text>
+  <text x="100" y="170" fill="#f8fafc" font-family="Arial, sans-serif" font-size="34" font-weight="bold">Point-in-Time Financial RAG</text>
+  <text x="100" y="205" fill="#94a3b8" font-family="Arial, sans-serif" font-size="18">Frozen LLMs + Bayesian Market-Feedback Adaptive Retrieval</text>
+  <rect x="100" y="245" width="185" height="90" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="120" y="285" fill="#38bdf8" font-family="Arial, sans-serif" font-size="28" font-weight="bold">95,185</text>
+  <text x="120" y="315" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="14">FNSPID News Anchors</text>
+  <rect x="307" y="245" width="185" height="90" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="327" y="285" fill="#818cf8" font-family="Arial, sans-serif" font-size="28" font-weight="bold">122,436</text>
+  <text x="327" y="315" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="14">SEC EDGAR Paragraphs</text>
+  <rect x="514" y="245" width="185" height="90" rx="12" fill="#1e293b" stroke="#334155"/>
+  <text x="534" y="285" fill="#34d399" font-family="Arial, sans-serif" font-size="28" font-weight="bold">0% Leak</text>
+  <text x="534" y="315" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="14">Strict Point-in-Time</text>
+  <rect x="100" y="370" width="600" height="125" rx="14" fill="#090d16" stroke="#1e293b"/>
+  <text x="125" y="405" fill="#e2e8f0" font-family="monospace" font-size="15">1. Event Classifier + 252D Rolling OLS Residual Labels</text>
+  <text x="125" y="435" fill="#e2e8f0" font-family="monospace" font-size="15">2. Hybrid Retrieval (BM25 + Dense) + Bayesian Source Memory</text>
+  <text x="125" y="465" fill="#38bdf8" font-family="monospace" font-size="15">3. Frozen LLM (Qwen2.5 / Llama-3.1) -> 1D/3D/5D Signals</text>
+</svg>

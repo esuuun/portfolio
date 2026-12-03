@@ -11,9 +11,14 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from "./ui/avatar";
 import { Button } from "./ui/button";
 import { Instagram, Twitter } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 
 function About() {
+  const { scrollYProgress } = useScroll({
+    offset: ["start end", "end start"],
+  });
+  const y = useTransform(scrollYProgress, [0, 1], [100, -100]);
+
   const upAnimation = (delay = 0) => ({
     initial: { opacity: 0, y: 30 },
     animate: {
@@ -30,6 +35,7 @@ function About() {
       variants={upAnimation(0.4)}
       whileInView="animate"
       viewport={{ amount: 0.5 }}
+      style={{ y: y }}
       className="w-screen md:p-10 p-4 flex justify-center"
     >
       <Card className="bg-secondary/5 w-full lg:max-w-[83%] md:p-7 rounded-3xl">
